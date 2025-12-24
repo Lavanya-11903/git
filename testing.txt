@@ -1,0 +1,3 @@
+Manual Testing
+testing software without using any tools inorder to finds defects called as manual testing
+
